@@ -1,0 +1,30 @@
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.card {
+  background: #1a1a1a;
+  color: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.6);
+}
+
+.card img {
+  border-radius: 50%;
+  margin-bottom: 12px;
+  background: #222222;
+  padding: 8px;
+  width: 8rem;
+  height: 8rem;
+}

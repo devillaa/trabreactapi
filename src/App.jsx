@@ -1,9 +1,8 @@
 import { useState } from 'react'
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
-import Quote from './components/quote'
+import Agents from './components/Agents/Agents'
+import Guns from  './components/Guns/Guns'
 
 function App() {
   return (
@@ -14,8 +13,8 @@ function App() {
       <div>
         <nav>
           <ul>
-            <li> <Link to="/" >Home</Link> </li>
-            <li> <Link></Link> </li>
+            <li> <Link to="/Agents" > Agents </Link> </li>
+            <li> <Link to="/Guns"> Guns</Link> </li>
           </ul>
         </nav>
       </div>
@@ -23,8 +22,8 @@ function App() {
     
       <div>
         <Routes>
-          <Route path='/' element={<Quote/>} />
-          <Route/>
+          <Route path='/Agents' element={<Agents/>} />
+          <Route path='/Guns' element={<Guns/>} />
           <Route/>
         </Routes>
       </div>
