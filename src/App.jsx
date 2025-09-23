@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
 import './App.css'
 import Agents from './components/Agents/Agents'
 import Guns from  './components/Guns/Guns'
+import Home from './components/Home/Home' 
 
 function App() {
   return (
@@ -12,7 +13,8 @@ function App() {
 
       <div>
         <nav>
-          <ul>
+          <ul className='navigations'>
+            <li> <Link to="/"> Home </Link> </li>
             <li> <Link to="/Agents" > Agents </Link> </li>
             <li> <Link to="/Guns"> Guns</Link> </li>
           </ul>
@@ -24,7 +26,7 @@ function App() {
         <Routes>
           <Route path='/Agents' element={<Agents/>} />
           <Route path='/Guns' element={<Guns/>} />
-          <Route/>
+          <Route path='/' element={ <Home/> } />
         </Routes>
       </div>
   

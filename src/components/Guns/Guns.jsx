@@ -10,7 +10,6 @@ const Weapons = () => {
     setCarregando(true);
     try {
       const resposta = await axios.get("https://valorant-api.com/v1/weapons");
-      // A API retorna um objeto com data que contém um array de armas
       setWeapons(resposta.data.data);
     } catch (erro) {
       console.error("Erro ao buscar armas:", erro);
@@ -39,7 +38,6 @@ const Weapons = () => {
                 className="weapon-icon"
               />
               <h3>{arma.displayName}</h3>
-              {/* Algumas armas têm category ou type, pode exibir se quiser */}
               <p>{arma.shopData?.category ?? arma.weaponStats?.fireRate ?? "Categoria não disponível"}</p>
             </div>
           ))}

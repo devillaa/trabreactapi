@@ -40,3 +40,21 @@
 .read-the-docs {
   color: #888;
 }
+
+.navigations {
+  display: flex;
+  justify-content: space-between;
+}
+
+.navigations li {
+  list-style-type: none;
+}
+
+.navigations li a {
+  color: rgb(0, 255, 0);
+  font-weight: bold;
+}
+
+.navigations li a:hover {
+  color: rgb(225, 255, 0);
+}
